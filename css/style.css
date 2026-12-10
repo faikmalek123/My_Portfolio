@@ -571,3 +571,61 @@ footer p {
         padding: 23px;
     }
 }
+
+
+/* ADVANCED SKILLS SECTION */
+
+.skills-section {
+    padding: 80px 8%;
+    background: #0b0b14;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    color: white;
+}
+
+.section-title h2 span {
+    color: #a855f7;
+}
+
+.section-title p {
+    color: #aaa;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.skill-card {
+    background: #171526;
+    border: 1px solid #39304f;
+    border-radius: 14px;
+    padding: 28px 20px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7;
+    box-shadow: 0 8px 25px #a855f733;
+}
+
+.skill-card h3 {
+    color: #c084fc;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #ccc;
+    font-size: 14px;
+}
+
